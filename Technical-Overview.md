@@ -4,6 +4,7 @@ To understand how the mod works on the client-side, we need to examine how Minec
 Since version 1.19.4, Mojang added hopper support for jukeboxes, shifting the responsibility for jukebox playback to the server. The server has hardcoded music disc lengths, so it knows when to stop the current disc and play the next one. This causes custom music discs to stop if they exceed the length of a vanilla disc.
 
 ### How Jukeboxes Work
+### NOTE: Some of these functions are changed in 1.21.4, but the main concepts still apply
 Jukeboxes are controlled by the server. When a jukebox starts or stops playing, the server sends a _packet_ to the clients instructing them to play or stop the music. Specifically, a WorldEvent packet with event ID 1010 (play) or 1011 (stop) is sent. These packets trigger the _playSong_ method on the client, which stops any current song and plays the new one.
 
 ![technicaldiagram](https://github.com/Alpha-DS/Client-side-Custom-Music-Disc-Fix/assets/145197049/1c987419-00f9-4fed-88e0-ab1aff05663a)
@@ -26,3 +27,6 @@ This mod also includes an option to simulate hopper support for jukeboxes. The c
 
 #### Jukebox Particles Synchronization
 When a jukebox is playing a music disc, the server sends note particles to the clients every second. This option lets the client handle the particle display. After receiving and verifying the first jukebox particle, the client synchronizes and renders the particles locally with the music, ignoring further particle packets from the same jukebox.
+
+#### Disable Disc Attenuation
+If the option is enabled, the mod alters the metadata of a sound instance right before it is scheduled to play.
