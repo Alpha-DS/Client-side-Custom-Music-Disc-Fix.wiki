@@ -9,9 +9,7 @@ When to enable:
 * Recommended to leave on unless it causes conflicts or does not function as expected.
 
 When to disable:
-* If your world contains a large number of entities and this feature causes performance issues.
-* If the feature somehow conflicts with your other mods.
-* If the feature does not work as expected.
+* If your world contains a large number of entities and this feature somehow causes performance issues (Not expected).
 
 ## Use Jukebox Breaking Workaround
 **Default value**: True<br>
@@ -23,11 +21,9 @@ When to enable:
 
 When to disable:
 * If breaking a large number of blocks causes performance issues.
-* If the feature somehow conflicts with your other mods.
-* If the feature does not work as expected.
 
 ## Synchronize Jukebox Particles
-**Default value**: True_<br>
+**Default value**: True<br>
 **Description**: Jukebox particles will synchronize with the client instead of the server.<br>
 **Performance**: Called every time a block update packet is received.
 
@@ -36,8 +32,6 @@ When to enable:
 
 When to disable:
 * If you want the particles to reflect the jukebox's server state.
-* If the feature somehow conflicts with your other mods.
-* If the feature does not work as expected.
 
 ## Simulate Hopper Support
 **Default value**: True<br>
@@ -50,5 +44,15 @@ When to enable:
 When to disable:
 * If your custom music discs are shorter than the vanilla music discs.
 * If you do not plan on using jukeboxes with hoppers.
-* If the feature somehow conflicts with your other mods.
-* If the feature does not work as expected.
+
+## Disable Disc Attenuation
+**Default value**: False<br>
+**Description**: Disable attenuation for music discs allowing music to be listened anywhere in the world.<br>
+**Performance**: Called every time a new sound is is played on the client.
+
+When to enable:
+* If you want to listen to music away from your jukebox without wanting to convert your ogg files to stereo.
+
+When to disable:
+* If you want to listen to music discs the vanilla way.
+* If your sound files are already in stereo.
