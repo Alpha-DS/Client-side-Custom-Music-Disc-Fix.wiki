@@ -1,4 +1,5 @@
 ## Set Up Your Resource Pack
+### NOTE: This page and the resource pack template will no longer be updated. Please consult online resources to build your pack.
 You must have a valid resource pack in order to listen to custom music with this mod. This page will provide a step-by-step guide to creating your own custom resource pack. If you only want to test out this mod, you can simply download and use the template as your resource pack.
 
 1. Download the resource pack template [here](https://github.com/Alpha-DS/Client-side-Custom-Music-Disc-Fix/tree/main/assets/templates). Make sure to select the correct version.
